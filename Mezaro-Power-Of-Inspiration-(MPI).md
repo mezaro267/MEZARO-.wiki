@@ -1,0 +1,1 @@
+Raihlah apa yang anda inginkan dan jangan pernah menyerah, terus mencoba dan percayalah anda akan menemukan jalan keluar dari semua perjalanan tantangan yang anda hadapi.
